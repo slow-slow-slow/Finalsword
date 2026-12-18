@@ -3,7 +3,7 @@
 Minecraft 1.20.1 · Forge 47.x · 匠魂 3（TConstruct）附属
 需要 TConstruct 3.9+、Mantle 1.10+；当前版本按 Forge 47.4.28、TConstruct 3.12.1.231、Mantle 1.11.128 构建。
 
-作者：眠（sleep） · 许可：MIT · 版本：1.0.0
+作者：眠（sleep）(用大肥鱼写的,我取的名字) · 许可：MIT · 版本：1.0.0
 
 ## 安装
 
