@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "finalsword:ocean_ingot"
+  },
+  "result": {
+    "amount": 90,
+    "fluid": "finalsword:molten_ocean"
+  },
+  "temperature": 950,
+  "time": 65
+}

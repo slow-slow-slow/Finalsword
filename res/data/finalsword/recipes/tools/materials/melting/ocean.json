@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "finalsword:ocean",
+  "result": {
+    "amount": 90,
+    "fluid": "finalsword:molten_ocean"
+  },
+  "temperature": 950
+}

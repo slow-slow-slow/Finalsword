@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "finalsword:item/sea_crystal_ingot"
+  }
+}

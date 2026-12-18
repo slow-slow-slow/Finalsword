@@ -1,0 +1,24 @@
+{
+  "type": "tconstruct:modifier",
+  "allow_crystal": true,
+  "inputs": [
+    {
+      "type": "forge:partial_nbt",
+      "item": "minecraft:potion",
+      "nbt": "{Potion:\"minecraft:strong_swiftness\"}"
+    }
+  ],
+  "level": 1,
+  "result": "finalsword:swiftness",
+  "slots": {
+    "upgrades": 1
+  },
+  "tools": [
+    {
+      "item": "finalsword:zhongjian"
+    },
+    {
+      "tag": "tconstruct:modifiable/ranged/bows"
+    }
+  ]
+}

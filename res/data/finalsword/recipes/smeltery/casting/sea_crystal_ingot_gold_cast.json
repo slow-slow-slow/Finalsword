@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:casting_table",
+  "cast": {
+    "tag": "tconstruct:casts/multi_use/ingot"
+  },
+  "cooling_time": 80,
+  "fluid": {
+    "amount": 90,
+    "fluid": "finalsword:molten_sea_crystal"
+  },
+  "result": "finalsword:sea_crystal_ingot"
+}

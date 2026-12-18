@@ -1,0 +1,12 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "tconstruct:hydraulic"
+    },
+    {
+      "level": 1,
+      "name": "finalsword:instinct_release"
+    }
+  ]
+}

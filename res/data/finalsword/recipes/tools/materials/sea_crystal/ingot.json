@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "finalsword:sea_crystal_ingot"
+  },
+  "material": "finalsword:sea_crystal",
+  "needed": 1,
+  "value": 1
+}

@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "finalsword:ocean_ingot"
+  },
+  "material": "finalsword:ocean",
+  "needed": 1,
+  "value": 1
+}

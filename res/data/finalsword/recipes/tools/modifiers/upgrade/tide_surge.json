@@ -1,0 +1,19 @@
+{
+  "type": "tconstruct:modifier",
+  "allow_crystal": true,
+  "inputs": [
+    {
+      "item": "minecraft:conduit"
+    }
+  ],
+  "level": {
+    "max": 4
+  },
+  "result": "finalsword:tide_surge",
+  "slots": {
+    "upgrades": 1
+  },
+  "tools": {
+    "item": "finalsword:zhongjian"
+  }
+}

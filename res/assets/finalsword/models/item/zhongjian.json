@@ -1,0 +1,26 @@
+{
+  "loader": "tconstruct:tool",
+  "parent": "forge:item/default-tool",
+  "textures": {
+    "head": "finalsword:item/tool/zhongjian/blade",
+    "handle": "finalsword:item/tool/zhongjian/handle",
+    "guard": "finalsword:item/tool/zhongjian/guard",
+    "binding": "finalsword:item/tool/zhongjian/binding",
+    "plate": "finalsword:item/tool/zhongjian/plate"
+  },
+  "modifier_maps": ["tconstruct:sword"],
+  "modifier_roots": ["tconstruct:item/tool/sword/modifiers/"],
+  "parts": [
+    { "name": "handle", "index": 1 },
+    { "name": "plate", "index": 4 },
+    { "name": "binding", "index": 3 },
+    { "name": "head", "index": 0 },
+    { "name": "guard", "index": 2 }
+  ],
+  "overrides": [
+    { "predicate": { "finalsword:charge": 0.25 }, "model": "finalsword:item/zhongjian_c1" },
+    { "predicate": { "finalsword:charge": 0.5 }, "model": "finalsword:item/zhongjian_c2" },
+    { "predicate": { "finalsword:charge": 0.75 }, "model": "finalsword:item/zhongjian_c3" },
+    { "predicate": { "finalsword:charge": 1.0 }, "model": "finalsword:item/zhongjian_c4" }
+  ]
+}

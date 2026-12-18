@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_melting",
+  "input": "finalsword:sea_crystal",
+  "result": {
+    "amount": 90,
+    "fluid": "finalsword:molten_sea_crystal"
+  },
+  "temperature": 1100
+}

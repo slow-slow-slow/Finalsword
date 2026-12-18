@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "finalsword:sea_crystal_ingot"
+  },
+  "result": {
+    "amount": 90,
+    "fluid": "finalsword:molten_sea_crystal"
+  },
+  "temperature": 1100,
+  "time": 80
+}
