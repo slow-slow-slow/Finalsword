@@ -12,6 +12,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.UseAnim;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.AABB;
+import net.minecraftforge.fml.ModList;
 import slimeknights.tconstruct.library.tools.definition.ToolDefinition;
 import slimeknights.tconstruct.library.tools.item.ModifiableItem;
 import slimeknights.tconstruct.library.tools.nbt.ToolStack;
@@ -72,7 +73,12 @@ public class ZhongjianItem extends ModifiableItem {
             if (!(e instanceof LivingEntity target)) continue;
             if (target instanceof Player) continue;
             if (target.m_20275_(px, py, pz) > rangeSq) continue;
-            target.m_6469_(player.m_269291_().m_269075_(player), damage);
+            float before = target.m_21223_();
+            boolean hurt = target.m_6469_(player.m_269291_().m_269075_(player), damage);
+            if (hurt && ModList.get().isLoaded("tinkerslevellingaddon")) {
+                float dealt = before - target.m_21223_();
+                LevellingCompat.awardAttackExperience(player, stack, target, dealt);
+            }
         }
     }
 }

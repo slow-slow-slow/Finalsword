@@ -7,6 +7,7 @@ MC=1.20.1-20230612.114412
 FG=1.20.1-47.4.28
 TC="$BASE/libs/tconstruct.jar"
 MA="$BASE/libs/mantle.jar"
+TL="${TL_JAR:-$BASE/libs/tinkerslevellingaddon.jar}"
 CP="$L/net/minecraftforge/forge/$FG/forge-$FG-client.jar"
 CP="$CP:$L/net/minecraftforge/forge/$FG/forge-$FG-universal.jar"
 CP="$CP:$L/net/minecraft/client/$MC/client-$MC-srg.jar"
@@ -29,7 +30,7 @@ CP="$CP:$L/io/netty/netty-common/4.1.82.Final/netty-common-4.1.82.Final.jar"
 CP="$CP:$L/org/joml/joml/1.10.8/joml-1.10.8.jar"
 CP="$CP:$L/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar"
 CP="$CP:$L/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar"
-CP="$CP:$TC:$MA"
+CP="$CP:$TC:$MA:$TL"
 cd "$BASE"
 rm -rf classes && mkdir -p classes
 JAVAC="${JAVAC:-javac}"

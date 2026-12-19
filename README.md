@@ -16,6 +16,7 @@ Minecraft 1.20.1 · Forge 47.x · 匠魂 3（TConstruct）附属
 - 长按右键蓄力（拉弓姿势），蓄力时剑身分四段变亮。
 - 松开后对周围 20 格内所有非玩家生物造成一次伤害：`玩家攻击伤害 × 2 × 蓄力比例`。
 - 默认蓄满 20 tick（1 秒），半蓄 10 tick 约 1 倍伤害，满蓄 2 倍；范围是半径 20 格的球形范围。
+- 与 **Tinkers' Levelling Addon**（1.20.1-1.5.0 测试）兼容：装了该插件且终剑带有 `improvable` 时，蓄力命中也会按插件规则（实际伤害 + 加成）给终剑加升级经验。
 
 ## 材料
 
@@ -53,7 +54,7 @@ Minecraft 1.20.1 · Forge 47.x · 匠魂 3（TConstruct）附属
 
 源码在 `src/` 和 `res/`，`compile.sh`、`build.py`、`make_textures.py` 一并附上。
 
-需要 JDK 17 和 Forge 47.4.28 的库；把 TConstruct 与 Mantle 的 jar 放到 `libs/tconstruct.jar`、`libs/mantle.jar`。然后：
+需要 JDK 17 和 Forge 47.4.28 的库；把 TConstruct 与 Mantle 的 jar 放到 `libs/tconstruct.jar`、`libs/mantle.jar`；装过 Tinkers Levelling Addon 的话再把它放到 `libs/tinkerslevellingaddon.jar`（仅编译时需要，运行时可没有）。然后：
 
 ```
 export MC_LIBS="D:/pcl/.minecraft/libraries"   # 改成你本机的 .minecraft/libraries
